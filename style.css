@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7ff;
+  color: #222;
+  transition: 0.5s;
+}
+
+/* THEMES */
+body.study-theme {
+  background: #e8f5ff;
+}
+
+body.event-theme {
+  background: #fff0e6;
+}
+
+body.leisure-theme {
+  background: #f4edff;
+}
+
+/* NIGHT */
+body.night {
+  background: #101827;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.card {
+  background: white;
+  border-radius: 25px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: 0.5s;
+}
+
+body.night .card {
+  background: #1d2333;
+  color: white;
+}
+
+#mascot {
+  width: 120px;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.info {
+  margin: 15px;
+  font-size: 18px;
+}
+
+h1 {
+  color: #2563eb;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+}
